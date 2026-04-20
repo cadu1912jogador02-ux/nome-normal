@@ -1,0 +1,12 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Object","order":3,"path":"folders/Object.yy",},
+    {"name":"Sprites","order":2,"path":"folders/Sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"Parede1","order":2,"path":"objects/Parede1/Parede1.yy",},
+    {"name":"Survival2","order":1,"path":"objects/Survival2/Survival2.yy",},
+    {"name":"Sprite2","order":1,"path":"sprites/Sprite2/Sprite2.yy",},
+    {"name":"Sprite3","order":2,"path":"sprites/Sprite3/Sprite3.yy",},
+  ],
+}
